@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Countdown Website</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background: #f0f0f0;
+        }
+        #countdown {
+            font-size: 2em;
+            color: #333;
+        }
+        #input-section {
+            margin-bottom: 30px;
+        }
+        input, button {
+            font-size: 1em;
+            padding: 5px 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Countdown Timer</h1>
+    <div id="input-section">
+        <input type="date" id="date-input">
+        <input type="time" id="time-input">
+        <button onclick="setCountdown()">Set Countdown</button>
+    </div>
+    <div id="countdown"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
